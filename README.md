@@ -19,7 +19,19 @@ Write a Java program that handles multiple types of exceptions in several scenar
   - Display the result if successful.
   - Print the exception message if thrown.
   - Use a `finally` block to print a message indicating that the section is complete: "Section X complete".
+ 
+```java
+public class Main {
 
+    /* write the method here */
+
+    public static void main(String[] args) {
+      /* add your code here */
+    
+    }
+
+}
+```
 
 **Expected Output**
 ```
