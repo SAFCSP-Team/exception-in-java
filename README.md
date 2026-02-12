@@ -4,20 +4,22 @@
 This project’s main focus is on understanding how to use exception handling in Java.
 
 ### Problem
-Write a Java program that handles multiple types of exceptions in several scenarios.
+Write a Java program that **handles multiple types of exceptions** in several scenarios.
 
 ### Implementation
 
-- In the `Main` class:
-  - Write a static method `positiveDivision(int a, int b)` that may **throw** an `IllegalArgumentException` if the result of (a / b) is negative or zero, and `ArithmeticException` if b is zero, otherwise return the result.
-- In the `main` method, catch and handle `IllegalArgumentException` and `ArithmeticException` with a finally block structure for three sections:
-  -  Section 1: Call `positiveDivision` with 10 and 2.
-  -  Section 2: Call `positiveDivision` with 2 and 4.
-  -  Section 3: Call `positiveDivision` with 8 and 0.
+- Implement a static method `positiveDivision(int a, int b)`:
+  - **Throws `ArithmeticException`** if `b` is **zero**.
+  - **Throws `IllegalArgumentException`** if the result of `a/b` is **0 or negative**
+  - **Returns the result** if no exceptions occur.
+- In the `main` method, catch and handle `IllegalArgumentException` and `ArithmeticException` with a `finally` block in three sections:
+  -  Section 1: Call `positiveDivision` with **10** and **2**.
+  -  Section 2: Call `positiveDivision` with **2** and **4**.
+  -  Section 3: Call `positiveDivision` with **8** and **0**.
 - For each section:
-  - Use a `try` statement with **multiple catch blocks**: one for `IllegalArgumentException`, one for `ArithmeticException`.
-  - Display the result if successful.
-  - Print the exception message if thrown.
+  - Use a `try` statement with **multiple catch blocks** for `IllegalArgumentException` and `ArithmeticException`.
+  - **Display the result** if successful.
+  - **Print the exception message** if thrown.
   - Use a `finally` block to print a message indicating that the section is complete: "Section X complete".
  
 ```java
@@ -33,7 +35,7 @@ public class Main {
 }
 ```
 
-**Expected Output**
+**Sample Output**
 ```
 == Section 1 ==
 Result: 5
